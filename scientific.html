@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scientific Calculator — Debuggable</title>
+  <link rel="stylesheet" href="scientific.css" />
+</head>
+<body>
+  <div class="calculator" id="calculator">
+    <input type="text" id="display" class="display" readonly />
+
+    <div class="buttons" id="buttons">
+      <!-- Example buttons; add the rest similarly -->
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="/">÷</button>
+
+      <button data-fn="sin">sin</button>
+      <button data-fn="cos">cos</button>
+      <button data-fn="tan">tan</button>
+
+      <button data-value="(">(</button>
+      <button data-value=")">)</button>
+      <button data-action="clear">C</button>
+      <button data-action="del">DEL</button>
+
+      <button data-value="pi">π</button>
+      <button data-value="e">e</button>
+
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button data-action="calc" class="operator">=</button>
+    </div>
+  </div>
+
+  <!-- script at end so DOM is ready -->
+  <script src="scientific.js"></script>
+</body>
+</html>

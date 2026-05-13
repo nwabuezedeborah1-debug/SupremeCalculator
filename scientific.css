@@ -1,0 +1,81 @@
+body {  
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+.calculator {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: auto;
+}
+
+.display {
+  width: 100%;
+  height: 60px;
+  background: #000;
+  color: #0f0;
+  text-align: right;
+  font-size: 1.8em;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 72px);
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  height: 56px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #444;
+  color: white;
+  transition: 0.12s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button:hover {
+  background: #666;
+}
+
+.operator {
+  background: #ff9500;
+}
+
+.operator:hover {
+  background: #ffaa33;
+}
+
+#equals {
+  background: #1e90ff;
+  color: #fff;
+  grid-column: 5 / 6;
+  height: 56px;
+}
+
+#degRad {
+  background: #666;
+}
+
+@media (max-width: 520px) {
+  .buttons { grid-template-columns: repeat(4, 68px); }
+  button { height: 52px; }
+}
